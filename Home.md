@@ -15,5 +15,7 @@ _This is for both server and client._
 
 [Merchant Creation](https://github.com/AustereTony-MCMods/Better-Merchants/wiki/Merchant-Creation)
 
+[Menu Setting](https://github.com/AustereTony-MCMods/Better-Merchants/wiki/Menu-Setting)
 
+[Custom Currency](https://github.com/AustereTony-MCMods/Better-Merchants/wiki/Custom-Currency)
 
