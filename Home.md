@@ -1,6 +1,8 @@
 Modification allows you to create advanced merchants who are able to sell and buy items. As a currency, traders can 
 use virtual currency from Grand Economy or any item. Any entity (EntityLiving) can be assigned as a trader. Based on Oxygen: Merchants.
+
 _This is for both server and client._
+
 **Features**
 
 * Create and manage merchant profiles through a simple menu.
