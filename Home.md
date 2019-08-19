@@ -13,7 +13,7 @@ _This is for both server and client._
 
 **Guide**
 
-[TODO] Merchant Creation
+[Merchant Creation](https://github.com/AustereTony-MCMods/Better-Merchants/wiki/Merchant-Creation)
 
 
 
